@@ -1,0 +1,164 @@
+.header {
+    background-color: #ac6a14;
+    width: 1256px;
+    height: 150px;
+    justify-content: space-between;
+    display: flex;
+    border-radius: 0 0 70px 70px;
+}
+
+.link {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.link a {
+    padding: 20px;
+    font-size: 20px;
+    text-decoration-line: none;
+    color: aliceblue;
+    height: 0px;
+}
+
+.link :hover {
+    color: aquamarine;
+    scale: 1.1;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.search {
+    padding-top: 40px;
+}
+
+.search input {
+    border-radius: 10px;
+
+    height: 25px;
+}
+
+.search button {
+    border-radius: 10px;
+    width: 70px;
+    height: 30px;
+}
+
+.search :hover {
+    color: #ac6a14;
+}
+
+.cards-one img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.cards-one img:hover {
+    scale: 1.1;
+}
+
+.trending-cards {
+    margin-top: 40px;
+    margin-left: 30px;
+    display: flex;
+    gap: 2rem;
+    height: 300px;
+}
+
+.cards-one {
+    background-color: rgba(167, 117, 18, 0.591);
+    width: 300px;
+    color: aliceblue;
+    border-radius: 20px;
+}
+
+.card-name-one {
+    padding: 0 7px;
+    padding-bottom: 3px;
+}
+
+.card-name-one button {
+    margin-left: 240px;
+    border-radius: 30px;
+
+
+}
+
+.card-name-one button:hover {
+    color: #ac6a14;
+    scale: 1.1;
+}
+
+.cards-two {
+    margin-left: 100px;
+    background-color: rgba(167, 117, 18, 0.591);
+    width: 300px;
+    color: aliceblue;
+    border-radius: 20px;
+    overflow: visible;
+}
+
+.cards-two img {
+    width: 300px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    height: 170px;
+}
+
+.cards-two img:hover {
+    scale: 1.1;
+}
+
+.card-name-two {
+    margin-top: -50px;
+    padding: 0 7px;
+}
+
+.card-name-two button {
+    margin-left: 240px;
+    border-radius: 30px;
+
+}
+
+.card-name-two button:hover {
+    color: #ac6a14;
+    scale: 1.1;
+}
+
+.cards-three {
+    margin-left: 130px;
+    background-color: rgba(167, 117, 18, 0.591);
+    width: 300px;
+    color: aliceblue;
+    border-radius: 20px;
+    overflow: visible;
+}
+
+.cards-three img {
+    width: 300px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    height: 170px;
+}
+
+.cards-three img:hover {
+    scale: 1.1;
+}
+
+.card-name-three {
+    margin-top: -50px;
+    padding: 0 7px;
+}
+
+.card-name-three button {
+     margin-left: 240px;
+    border-radius: 30px;
+
+}
+
+.card-name-three button:hover {
+     color: #ac6a14;
+     scale: 1.1;
+}
